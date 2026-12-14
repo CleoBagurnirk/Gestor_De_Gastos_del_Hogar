@@ -12,7 +12,7 @@ public class ConexionBD {
     public static Connection conectar() throws SQLException {
 
         // Datos de conexión Oracle
-        String walletDir = "C:/Users/a/Desktop/Duoc/HogarSync/database";
+        String walletDir = "C:/Users/a/Desktop/Duoc/HogarSync/BD";
         String alias = "basededatospoo123_low";
         String usuario = "ADMIN";
         String clave = "Demonday#261";

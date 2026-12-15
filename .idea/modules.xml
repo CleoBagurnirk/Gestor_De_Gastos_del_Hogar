@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Gestor_De_Gastos_del_Hogar.iml" filepath="$PROJECT_DIR$/.idea/Gestor_De_Gastos_del_Hogar.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HogarSync/.idea/Gestor_De_Gastos_del_Hogar.iml" filepath="$PROJECT_DIR$/HogarSync/.idea/Gestor_De_Gastos_del_Hogar.iml" />
     </modules>
   </component>
 </project>

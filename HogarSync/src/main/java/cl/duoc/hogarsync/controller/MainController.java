@@ -329,7 +329,6 @@ public class MainController {
         cmbPeriodicidad.setValue(null);
     }
 
-    /** Muestra solo los campos del tipo elegido (gasto fijo, gasto variable o ingreso). */
     private void mostrarCamposSegunTipo() {
         String tipo = cmbTipo.getValue();
         mostrar(panelFijo, TIPO_FIJO.equals(tipo));
@@ -342,7 +341,6 @@ public class MainController {
         panel.setManaged(visible);
     }
 
-    /** La fecha de pago de un gasto fijo solo se puede indicar cuando ya no está Pendiente. */
     private void actualizarFechaPagoHabilitada() {
         boolean pendiente = movimientoEnEdicion == null
                 || EstadoMovimiento.PENDIENTE.equals(movimientoEnEdicion.getEstado());
@@ -369,7 +367,6 @@ public class MainController {
         }
     }
 
-    /** Recarga la tabla (respetando la búsqueda) y, si se indica, vuelve a seleccionar ese código. */
     private void cargarMovimientos(String codigoASeleccionar) {
         List<Movimiento> lista = movimientoService.listar(txtBuscar.getText());
         tablaMovimientos.setItems(FXCollections.observableArrayList(lista));

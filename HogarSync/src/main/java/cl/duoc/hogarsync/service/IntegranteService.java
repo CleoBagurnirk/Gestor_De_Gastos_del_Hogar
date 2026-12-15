@@ -6,7 +6,6 @@ import cl.duoc.hogarsync.util.Validaciones;
 
 import java.util.List;
 
-/** Reglas de negocio de los integrantes del hogar. */
 public class IntegranteService {
 
     private final IntegranteDAO integranteDAO;
@@ -19,10 +18,6 @@ public class IntegranteService {
         return integranteDAO.obtenerTodos();
     }
 
-    /**
-     * Valida y guarda un integrante. Si es nuevo se inserta; si no, se actualiza (el RUT no cambia).
-     * @return el integrante guardado, con el RUT normalizado (12345678-9).
-     */
     public Integrante guardar(String rut, String nombre, String telefono, boolean esNuevo) {
         String rutNormalizado = normalizarRut(rut);
         String nombreLimpio = nombre == null ? "" : nombre.trim();
@@ -60,7 +55,6 @@ public class IntegranteService {
         integranteDAO.eliminar(rut);
     }
 
-    /** Quita puntos y guion y vuelve a colocar el guion antes del dígito verificador. */
     public static String normalizarRut(String rut) {
         String limpio = rut == null ? "" : rut.replace(".", "").replace("-", "").trim().toUpperCase();
         if (limpio.length() > 1) {

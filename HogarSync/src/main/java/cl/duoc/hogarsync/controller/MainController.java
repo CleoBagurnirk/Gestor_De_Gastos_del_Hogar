@@ -35,19 +35,13 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Locale;
 
-/**
- * Controlador de la única ventana de HogarSync.
- * Solo se ocupa de la interfaz: lee los campos, llama a los servicios y muestra resultados.
- * Las reglas de negocio están en MovimientoService e IntegranteService.
- */
 public class MainController {
 
     private static final String TIPO_FIJO = "Gasto fijo";
     private static final String TIPO_VARIABLE = "Gasto variable";
     private static final String TIPO_INGRESO = "Ingreso";
     private static final String TEXTO_CODIGO_NUEVO = "Se genera al guardar";
-
-    // ---------- Formulario de movimientos (izquierda) ----------
+    // cara izquierda
     @FXML private TextField txtCodigo;
     @FXML private ComboBox<String> cmbTipo;
     @FXML private TextField txtDescripcion;
@@ -67,7 +61,7 @@ public class MainController {
     @FXML private Button btnGuardarMovimiento;
     @FXML private Button btnNuevoMovimiento;
 
-    // ---------- Administración de integrantes (izquierda) ----------
+   // Administra integrantes ana
     @FXML private TextField txtRut;
     @FXML private TextField txtNombre;
     @FXML private TextField txtTelefono;
@@ -79,7 +73,7 @@ public class MainController {
     @FXML private TableColumn<Integrante, String> colNombre;
     @FXML private TableColumn<Integrante, String> colTelefono;
 
-    // ---------- Movimientos (derecha) ----------
+    // cosas de izquierda osea tabla y cosas asi
     @FXML private TextField txtBuscar;
     @FXML private TableView<Movimiento> tablaMovimientos;
     @FXML private TableColumn<Movimiento, String> colCodigo;
@@ -91,33 +85,26 @@ public class MainController {
     @FXML private Button btnEliminarMovimiento;
     @FXML private Button btnAvanzarEstado;
 
-    // ---------- Barra de mensajes ----------
+    // mensajes
     @FXML private Label lblMensaje;
 
     private final MovimientoService movimientoService;
     private final IntegranteService integranteService;
 
-    /** Movimiento cargado en el formulario para modificarlo (null = se está creando uno nuevo). */
     private Movimiento movimientoEnEdicion;
-    /** Integrante cargado en el formulario para modificarlo (null = se está creando uno nuevo). */
     private Integrante integranteEnEdicion;
 
     private final PauseTransition pausaBusqueda = new PauseTransition(Duration.millis(300));
 
-    /** Constructor que usa FXMLLoader: trabaja con los DAO reales de Oracle. */
     public MainController() {
         this(new MovimientoBDDAO(), new IntegranteBDDAO());
     }
 
-    /** Constructor con DAO recibidos por parámetro (permite probar la pantalla sin Oracle). */
     public MainController(MovimientoDAO movimientoDAO, IntegranteDAO integranteDAO) {
         this.movimientoService = new MovimientoService(movimientoDAO);
         this.integranteService = new IntegranteService(integranteDAO);
     }
 
-    // =====================================================================
-    // Inicialización
-    // =====================================================================
 
     @FXML
     public void initialize() {
@@ -138,8 +125,6 @@ public class MainController {
         limpiarFormularioMovimiento();
         limpiarFormularioIntegrante();
 
-        // La ventana se muestra primero; los datos se cargan después para que un fallo de
-        // conexión no impida abrirla.
         Platform.runLater(this::cargarDatosIniciales);
     }
 
@@ -151,7 +136,6 @@ public class MainController {
         colEstado.setCellValueFactory(d -> new ReadOnlyStringWrapper(simboloEstado(d.getValue().getEstado())));
         colMonto.setCellValueFactory(d -> new ReadOnlyStringWrapper(formatearMonto(d.getValue().calcularMontoFinal())));
 
-        // Al seleccionar un movimiento, sus datos pasan al formulario de la izquierda.
         tablaMovimientos.getSelectionModel().selectedItemProperty().addListener((obs, anterior, seleccionado) -> {
             if (seleccionado != null) {
                 cargarMovimientoEnFormulario(seleccionado);
@@ -171,7 +155,7 @@ public class MainController {
                 txtRut.setText(seleccionado.getRut());
                 txtNombre.setText(seleccionado.getNombreCompleto());
                 txtTelefono.setText(seleccionado.getTelefono());
-                txtRut.setDisable(true); // el RUT identifica al integrante y no se modifica
+                txtRut.setDisable(true);
             }
             btnEliminarIntegrante.setDisable(seleccionado == null && integranteEnEdicion == null);
         });
@@ -187,9 +171,6 @@ public class MainController {
         }
     }
 
-    // =====================================================================
-    // Movimientos
-    // =====================================================================
 
     @FXML
     private void onGuardarMovimiento() {
@@ -417,10 +398,6 @@ public class MainController {
         }
     }
 
-    // =====================================================================
-    // Integrantes
-    // =====================================================================
-
     @FXML
     private void onGuardarIntegrante() {
         try {
@@ -429,7 +406,7 @@ public class MainController {
             Integrante guardado = integranteService.guardar(rut, txtNombre.getText(), txtTelefono.getText(), esNuevo);
             limpiarFormularioIntegrante();
             cargarIntegrantes();
-            cargarMovimientos(null); // por si cambió el nombre de un integrante con movimientos
+            cargarMovimientos(null);
             mensaje("Integrante " + guardado.getNombreCompleto() + (esNuevo ? " registrado." : " actualizado."));
         } catch (RuntimeException e) {
             manejarError(e);
@@ -483,11 +460,7 @@ public class MainController {
         btnEliminarIntegrante.setDisable(true);
     }
 
-    // =====================================================================
-    // Conversión de datos y mensajes
-    // =====================================================================
 
-    /** Acepta 150000, 150.000, 150000,50 o $150.000 (el punto de miles es costumbre chilena). */
     private BigDecimal parsearMonto(String texto) {
         String t = texto == null ? "" : texto.trim().replace("$", "").replace(" ", "");
         if (t.isEmpty()) {
@@ -526,9 +499,9 @@ public class MainController {
     }
 
     private String simboloEstado(String estado) {
-        if (EstadoMovimiento.PENDIENTE.equals(estado)) return "○ Pendiente";
-        if (EstadoMovimiento.PAGADO.equals(estado)) return "● Pagado";
-        if (EstadoMovimiento.CONCILIADO.equals(estado)) return "✓ Conciliado";
+        if (EstadoMovimiento.PENDIENTE.equals(estado)) return "Pendiente";
+        if (EstadoMovimiento.PAGADO.equals(estado)) return "Pagado";
+        if (EstadoMovimiento.CONCILIADO.equals(estado)) return "Conciliado";
         return "■ Cerrado";
     }
 
@@ -540,7 +513,6 @@ public class MainController {
         lblMensaje.setText(texto);
     }
 
-    /** Errores de validación se muestran como advertencia; los de base de datos, como error. */
     private void manejarError(RuntimeException e) {
         String texto = textoDeError(e);
         if (e instanceof IllegalArgumentException || e instanceof IllegalStateException) {
@@ -550,12 +522,11 @@ public class MainController {
         }
     }
 
-    /** Texto del error; si hay una causa (por ejemplo el error de Oracle), se agrega para poder diagnosticar. */
     private String textoDeError(RuntimeException e) {
         String texto = e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage();
         Throwable causa = e.getCause();
         if (causa != null && causa.getMessage() != null && !texto.contains(causa.getMessage())) {
-            texto += "\n\nDetalle técnico: " + causa.getMessage();
+            texto += "\n\nLo que me va a causar una ulcera " + causa.getMessage();
         }
         return texto;
     }

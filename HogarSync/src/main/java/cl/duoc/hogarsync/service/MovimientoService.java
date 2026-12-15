@@ -11,10 +11,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.List;
 
-/**
- * Reglas de negocio de los movimientos. Los controladores JavaFX solo llaman a esta clase
- * y esta clase usa el DAO; así la lógica no queda mezclada con la interfaz gráfica.
- */
+
 public class MovimientoService {
 
     public static final int MAX_HISTORICO_POR_INTEGRANTE = 20;
@@ -28,7 +25,6 @@ public class MovimientoService {
         this.movimientoDAO = movimientoDAO;
     }
 
-    /** Devuelve todos los movimientos o, si hay texto, los que coinciden por código, RUT o nombre. */
     public List<Movimiento> listar(String texto) {
         if (texto == null || texto.isBlank()) {
             return movimientoDAO.obtenerTodos();
@@ -40,7 +36,6 @@ public class MovimientoService {
         return movimiento != null && !EstadoMovimiento.CERRADO.equals(movimiento.getEstado());
     }
 
-    /** Registra un movimiento nuevo (siempre en estado Pendiente). */
     public void registrar(Movimiento nuevo) {
         nuevo.setEstado(EstadoMovimiento.PENDIENTE);
         validar(nuevo);
@@ -58,7 +53,6 @@ public class MovimientoService {
         movimientoDAO.insertar(nuevo);
     }
 
-    /** Modifica un movimiento existente conservando su código y su estado actual. */
     public void modificar(Movimiento original, Movimiento nuevo) {
         if (original == null) {
             throw new IllegalArgumentException("No hay un movimiento seleccionado para modificar.");
@@ -82,11 +76,6 @@ public class MovimientoService {
         movimientoDAO.eliminar(movimiento.getCodigo());
     }
 
-    /**
-     * Avanza el movimiento al siguiente estado (Pendiente, Pagado, Conciliado, Cerrado).
-     * Un gasto fijo que deja de estar Pendiente debe tener fecha de pago: si no la tiene, se usa la de hoy.
-     * Si la base de datos rechaza el cambio, el objeto vuelve a su estado anterior.
-     */
     public String avanzarEstado(Movimiento movimiento) {
         if (movimiento == null) {
             throw new IllegalArgumentException("Selecciona un movimiento.");
@@ -110,7 +99,7 @@ public class MovimientoService {
         }
     }
 
-    /** Valida los datos del movimiento según su tipo. */
+
     public void validar(Movimiento m) {
         if (m.getDescripcion() == null || m.getDescripcion().isBlank()) {
             throw new IllegalArgumentException("Completa la descripción.");

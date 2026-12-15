@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="94e7fbe5-73eb-40d7-9511-c64712c0a11b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/.name" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Gestor_De_Gastos_del_Hogar.iml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/Gestor_De_Gastos_del_Hogar.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/discord.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/discord.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HogarSync/src/main/java/cl/duoc/hogarsync/conexion/ConexionBD.java" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/src/main/java/cl/duoc/hogarsync/conexion/ConexionBD.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HogarSync/src/main/java/cl/duoc/hogarsync/controller/MainController.java" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/src/main/java/cl/duoc/hogarsync/controller/MainController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/conexion/ConexionBD.class" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/conexion/ConexionBD.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/controller/MainController.class" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/controller/MainController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/service/IntegranteService.class" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/service/IntegranteService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/service/MovimientoService.class" beforeDir="false" afterPath="$PROJECT_DIR$/HogarSync/target/classes/cl/duoc/hogarsync/service/MovimientoService.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000014864251445" />
+      <entry key="MS500" value="1.081523131596568" />
+      <entry key="S2" value="2.0167798741934737" />
+      <entry key="S5" value="2.9038277772949925" />
+      <entry key="S10" value="3.3805987680714615" />
+      <entry key="S30" value="3.7750322301621044" />
+      <entry key="S60" value="3.8917644170968404" />
+      <entry key="M2" value="4.024209735932363" />
+      <entry key="M5" value="4.344959573040021" />
+      <entry key="M10" value="4.595205859390511" />
+      <entry key="M15" value="4.709025178705" />
+      <entry key="M30" value="4.842755016229881" />
+      <entry key="H1" value="4.918188615938769" />
+      <entry key="H2" value="4.958263579662419" />
+      <entry key="H4" value="4.978919765529643" />
+      <entry key="D1" value="4.996456803818839" />
+      <entry key="W1" value="4.999493093786006" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6597539559296529" />
+      <entry key="MS500" value="0.9454593385199846" />
+      <entry key="S2" value="1.8151590689090207" />
+      <entry key="S5" value="2.772385124614058" />
+      <entry key="S10" value="3.302803235862241" />
+      <entry key="S30" value="3.7459720520805058" />
+      <entry key="S60" value="3.876798839290669" />
+      <entry key="M2" value="4.016544711252921" />
+      <entry key="M5" value="4.341754976842996" />
+      <entry key="M10" value="4.593552303383243" />
+      <entry key="M15" value="4.707907435064758" />
+      <entry key="M30" value="4.842187153950648" />
+      <entry key="H1" value="4.917902156591362" />
+      <entry key="H2" value="4.958119679325716" />
+      <entry key="H4" value="4.978847642630383" />
+      <entry key="D1" value="4.996444758903754" />
+      <entry key="W1" value="4.9994913724796834" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NU7fyZ15EraHr9WYo4ToUVc7Rh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Launcher.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master-one",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "discord-application",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\duoc\Codigos Github-Git-otras-weas\mi-primer-repositorio\Gestor_De_Gastos_del_Hogar\HogarSync" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="94e7fbe5-73eb-40d7-9511-c64712c0a11b" name="Changes" comment="" />
+      <created>1797289899804</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797289899804</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
